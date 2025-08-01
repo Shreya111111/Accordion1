@@ -1,0 +1,130 @@
+:root {
+  --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  --purple: #a500d8;
+  --blue: #1eb7ff;
+  --border-light: #e0e0e0;
+  --border-dark: #333;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.light {
+  background-color: #ffffff;
+  color: #000;
+}
+
+.dark {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+.accordion-container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.faq-heading {
+  text-align: center;
+  font-weight: 600;
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.light .faq-heading {
+  color: var(--purple);
+}
+
+.dark .faq-heading {
+  color: var(--blue);
+}
+
+.accordion-item {
+  border-bottom: 1px solid var(--border-light);
+}
+
+.dark .accordion-item {
+  border-color: var(--border-dark);
+}
+
+.accordion-question {
+  font-weight: bold;
+  font-size: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+  cursor: pointer;
+}
+
+.accordion-answer {
+  font-size: 0.95rem;
+  padding: 0.5rem 0 1rem 0;
+}
+
+/* Toggle button */
+.toggle-button {
+  display: flex;
+  justify-content: center;
+  margin: 1rem 0;
+}
+
+.toggle-button button {
+  padding: 0.6rem 1.5rem;
+  border: none;
+  border-radius: 25px;
+  background-color: #ccc;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.dark .toggle-button button {
+  background-color: #2e2e2e;
+  color: #e0e0e0;
+}
+
+/* ----------- Responsive Strict Media Queries ----------- */
+
+/* Small Devices (Mobiles) */
+@media screen and (max-width: 480px) {
+  .accordion-container {
+    padding: 1rem 0.5rem;
+  }
+
+  .faq-heading {
+    font-size: 1.3rem;
+  }
+
+  .accordion-question {
+    font-size: 0.95rem;
+  }
+}
+
+/* Medium Devices (Large Mobiles / Tablets Portrait) */
+@media screen and (min-width: 481px) and (max-width: 768px) {
+  .accordion-container {
+    padding: 1.5rem;
+  }
+
+  .faq-heading {
+    font-size: 1.4rem;
+  }
+}
+
+/* Large Devices (Tablets Landscape / Small Laptops) */
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+  .accordion-container {
+    padding: 2rem;
+  }
+}
+
+/* Extra Large Devices (Desktops) */
+@media screen and (min-width: 1025px) {
+  .accordion-container {
+    padding: 3rem;
+  }
+}
